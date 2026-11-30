@@ -31,3 +31,7 @@ Fields: `ns_per_op_per_thread` is per-thread service time; `mops_total` is aggre
 - Report medians over reps and the spread. Sandboxes/VMs give unrepresentative numbers.
 - macOS: mmap cold state is only as cold as `purge` makes it; Linux: also compare with `echo 3 > /proc/sys/vm/drop_caches` (root).
 - `--verify 0` isolates raw load cost from the unmix ALU work.
+
+## License
+
+Licensed under either of MIT ([LICENSE-MIT](LICENSE-MIT)) or Apache-2.0 ([LICENSE-APACHE](LICENSE-APACHE)), at your option.
