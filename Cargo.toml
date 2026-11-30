@@ -1,0 +1,12 @@
+[package]
+name = "roombench"
+version = "0.1.0"
+edition = "2021"
+description = "Access-pattern / cache-state / working-set benchmark: pread vs mmap vs procedural addressing"
+
+# Standalone, std-only (no external crates). Does not depend on the Asolaria repo.
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

@@ -1,0 +1,4 @@
+target/
+rooms.bin
+*.bin
+.DS_Store
