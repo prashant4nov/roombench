@@ -1,8 +1,10 @@
 # One Number Is Not a Benchmark: Access-Pattern, Cache-State and Working-Set Effects in Memory-Mapped Stores
 
-Draft, 2026-11-29. Exported from the working Claude Doc; Abstract (before Section 1) and Section 5 (Results) are not written yet and wait for the benchmark data in `results.csv`.
+Draft of 2026-11-29. Exported from the working document; the tables in Section 5 are generated from `results.csv` by `analysis/summarize.py`.
 
-<!-- TODO: Abstract (problem, method, three headline findings, what a reader should do differently) -->
+## Abstract
+
+A single "lookups per second" figure for a memory-mapped store can describe arithmetic, a memory copy, or a disk seek, and the number alone does not say which. We take a published benchmark whose headline figure of 1.35 ns per record comes from a sequential sweep of under 1% of a 100 GB store, and we measure how much each hidden factor moves such a figure. Using a small std-only harness, we run one fixed lookup workload under three access methods (positioned reads, memory mapping, procedural computation) across four access patterns, three working-set sizes, warm and cold caches, one and four threads, and both throughput and dependent-chain latency measurement: 540 runs on one Apple-silicon laptop. For memory mapping, cost per lookup ranges from 1.9 ns to 65.5 us, a factor of about 34,000, with access pattern and working-set size alone; the ranking of mapping against positioned reads reverses between access patterns. We conclude with a checklist of eight items that a lookup-rate claim should state, and release the harness and data.
 
 ## 1 Introduction
 
@@ -60,14 +62,14 @@ We fix the workload and vary the factors that the case study showed to be entang
 
 ## 4 Experimental setup
 
-All results come from one machine, an Apple MacBook Air (arm64) running macOS, with a 4 GiB store file on its internal SSD. The table lists what must be stated for the results to be interpretable. Items marked TO FILL are read off the machine before submission.
+All results come from one machine, an Apple MacBook Air (arm64) running macOS, with a 4 GiB store file on its internal SSD. The table lists what must be stated for the results to be interpretable. All items below were read off the machine.
 
 | Item | Value |
 | --- | --- |
-| Machine | MacBook Air, Apple silicon (arm64); model and year TO FILL |
-| Memory | TO FILL (GiB); the 4096 MiB working set exceeded usable RAM in practice, see Section 5 |
-| Storage | Internal SSD; capacity and free space TO FILL |
-| OS | macOS, version TO FILL |
+| Machine | MacBook Air, model identifier Mac15,12, Apple M3 (arm64) |
+| Memory | 8 GiB (8,589,934,592 bytes); the 4096 MiB working set exceeded the RAM available for file caching in practice, see Section 5 |
+| Storage | Internal SSD, 228 GiB volume, 95% full (9.9 GiB free, measured after the runs with the 4 GiB store present) |
+| OS | macOS 15.7.4 (build 24G517) |
 | Toolchain | Rust stable, `cargo build --release`, no external crates |
 | Store | 4096 MiB file of 536,870,912 records, created by `roombench make` |
 | Conditions | 3 methods x 4 patterns x 3 working sets x thread/mode combinations x warm/cold, 3 repetitions (540 runs) |
@@ -77,11 +79,74 @@ A second platform, ideally Linux on x86 with both an SSD and a spinning disk, is
 
 ## 5 Results
 
-<!-- TODO: tables and figures from results.csv, written after the benchmark run completes -->
+On one machine and one workload, the cost of an `mmap` lookup ranged from 1.9 ns to 65,528 ns, a factor of about 34,000, depending only on access pattern and working-set size. All 540 runs passed verification (zero failures), every condition has three repetitions, and the tables report medians. The 4096 MiB rows below are labelled warm, but the working set exceeded usable RAM, so they include paging (Section 7).
+
+**Table 1. Warm, one thread, throughput: ns per lookup (median).**
+
+| Working set (MiB) | Pattern | proc | mmap | pread |
+| --- | --- | --- | --- | --- |
+| 4 | seq | 1.9 | 1.9 | 319 |
+| 4 | stride | 2.2 | 2.2 | 328 |
+| 4 | rand | 3.5 | 3.5 | 339 |
+| 4 | hot | 4.9 | 4.7 | 335 |
+| 256 | seq | 2.0 | 1.9 | 320 |
+| 256 | stride | 2.2 | 11.3 | 419 |
+| 256 | rand | 3.3 | 11.7 | 418 |
+| 256 | hot | 4.7 | 9.9 | 377 |
+| 4096 | seq | 1.9 | 14.1 | 333 |
+| 4096 | stride | 2.2 | 13,528 | 8,335 |
+| 4096 | rand | 3.3 | 65,528 | 79,545 |
+| 4096 | hot | 4.7 | 15,400 | 50,049 |
+
+**Table 2. Warm, one thread, dependent chain: p50 of batch means, ns per lookup.**
+
+| Working set (MiB) | Pattern | proc | mmap | pread |
+| --- | --- | --- | --- | --- |
+| 4 | seq | 6.5 | 1.3 | 311 |
+| 4 | rand | 6.5 | 9.1 | 335 |
+| 256 | seq | 6.5 | 1.3 | 315 |
+| 256 | stride | 6.5 | 100 | 414 |
+| 256 | rand | 6.5 | 99 | 422 |
+| 256 | hot | 6.5 | 48 | 397 |
+| 4096 | seq | 6.5 | 1.3 | 326 |
+| 4096 | stride | 6.5 | 9,383 | 8,005 |
+| 4096 | rand | 6.5 | 62,352 | 68,979 |
+| 4096 | hot | 6.5 | 10,908 | 47,154 |
+
+Values of 1.3, 6.5 and 9.1 ns are single clock ticks (41.7 ns on this machine) divided by the 32-lookup batch, so differences below about 1.3 ns are not resolved. Read them as upper bounds, not as exact latencies.
+
+**Table 3. Cold, one thread, throughput: ns per lookup (median).**
+
+| Working set (MiB) | Pattern | mmap | pread |
+| --- | --- | --- | --- |
+| 4 | seq | 20 | 333 |
+| 4 | rand | 1,715 | 1,692 |
+| 256 | seq | 15 | 329 |
+| 256 | stride | 12,078 | 13,515 |
+| 256 | rand | 63,217 | 74,955 |
+| 256 | hot | 23,582 | 25,708 |
+| 4096 | seq | 17 | 331 |
+| 4096 | stride | 12,984 | 12,593 |
+| 4096 | rand | 108,556 | 105,502 |
+| 4096 | hot | 80,962 | 81,255 |
+
+**Findings.**
+
+1. **Cache-resident (4 MiB): mapped access equals computation.** `mmap` and `proc` agree to within 0.2 ns on every pattern, 1.9 to 4.9 ns. `pread` costs 319 to 339 ns per lookup whatever the pattern, about 100 to 170 times more, which is the per-syscall cost on this system.
+2. **In RAM but beyond cache (256 MiB): pattern now matters.** `mmap` throughput is 1.9 ns sequential and 11.7 ns random, a factor of six. A dependent random access costs about 99 ns against at most 1.3 ns sequential. A figure such as 31 to 34 ns for random mapped reads falls between our random throughput and random latency, so it cannot be interpreted without knowing which was measured.
+3. **Larger than RAM (4096 MiB): the same method is ****hundreds to thousands of**** times slower on random access.** Sequential `mmap` stays at 14 ns because readahead hides the device, but random access costs 65.5 us (`mmap`) and 79.5 us (`pread`), against 11.7 ns for random `mmap` at 256 MiB (5,600 times for mmap and 190 times for pread, comparing throughput figures).
+4. **The ranking of methods flips with pattern.** At 4096 MiB, `pread` beats `mmap` on strided access (8.3 us against 13.5 us), while `mmap` beats `pread` on the hot-set pattern (15.4 us against 50.0 us). No single "mmap is faster" or "pread is faster" statement holds.
+5. **Procedural computation is flat.** `proc` stays between 1.9 and 4.9 ns across every working set, because it reads no storage. Its ratio to any mapped figure therefore measures the memory regime of the mapped figure, not a property of the algorithm.
+6. **Cold random access costs about 100 us on this SSD.** Random cold access reaches 108.6 us (`mmap`) and 105.5 us (`pread`) at 4096 MiB, with the two methods within 3% of each other. This is about 100 times less than the 10 to 12 ms the case study reports for a laptop hard disk, so the device, not the access method, sets the cold cost. Cold sequential access stays at 15 to 20 ns (`mmap`) because of readahead.
+7. **Scaling with threads differs by method.** For warm random access at 256 MiB, four threads give 3.4x the aggregate rate for `proc`, 3.1x for `mmap` and only 1.3x for `pread`.
+
+**Ratios depend on the regime.** Dividing our cold random 4096 MiB `mmap` figure (108.6 us) by the in-cache sequential one (1.9 ns) gives a speed-up of about 57,000 times for the same method on the same machine. This number reflects a change of regime, in the same way the case study's seven-orders-of-magnitude ratios do.
+
+**Run-to-run spread.** Repetitions agree within 10% in 64 of the 180 conditions, within 25% in 124, and within a factor of two in 175 (spread = slowest over fastest of three runs, per-thread time). The median spread is 1.07 for warm conditions up to 256 MiB and 1.23 for cold conditions. The largest spreads are in cold and out-of-RAM runs: the three repetitions of `pread` hot-set cold at 256 MiB differ by a factor of 8.8, and the warm 4096 MiB conditions of mmap and pread differ by 1.05 to 2.14. We therefore report medians and keep all rows. Per-condition spreads are in `analysis/summary.md` in the artifact.
 
 ## 6 Discussion: what each number does and does not show
 
-The findings from Section 5 will be summarised here once the data is in. The checklist below does not depend on them. A performance claim for a memory or mapped-I/O store should state:
+Section 5 shows that one method's cost spans more than four orders of magnitude on one machine, and that the ranking of methods depends on the access pattern. The checklist below follows from that. A performance claim for a memory or mapped-I/O store should state:
 
 1. **Access pattern.** Sequential, strided, random or skewed, and the distribution if skewed.
 2. **Working set versus store size.** The fraction of the store touched, and its size relative to cache levels and free RAM.
@@ -99,8 +164,8 @@ Our conclusions are limited by the following.
 - **One machine and one OS.** Page size, readahead policy, cache management and SSD behaviour differ across systems. The Apple silicon page size is 16 KiB, not 4 KiB. Results may not transfer to x86 Linux or Windows.
 - **No spinning disk.** The case study's cold figure comes from a laptop hard disk. We cannot reproduce that device on this machine, so we do not re-measure the seek-bound end of the range.
 - **Cold-cache control is imperfect.** On macOS, `purge` empties the unified buffer cache but we cannot inspect the result, and the drive and controller keep their own caches. Cold figures are upper-bound estimates of uncached cost.
-- **Memory pressure.** When the working set exceeds free RAM, results include paging and are sensitive to other processes. We report this regime separately and do not label it warm.
-- **Latency percentiles.** Percentiles are over batch means of 32 lookups, so they hide single-lookup tails.
+- **Memory pressure.** When the working set exceeds free RAM, results include paging and are sensitive to other processes. We report this regime separately and do not label it warm. The test volume was also 95% full, which can reduce SSD write and paging performance, so the 4096 MiB figures may be slower than on a less full disk.
+- **Latency percentiles.** Percentiles are over batch means of 32 lookups, so they hide single-lookup tails, and the 41.7 ns clock tick on this machine limits resolution to about 1.3 ns per lookup. Longer batches would resolve the in-cache cases.
 - **Synthetic workload.** The verify-by-inverse-mix workload adds a fixed arithmetic cost per lookup. A raw-load variant is available (`--verify 0`), but real applications differ in their access distributions.
 - **Secondary source.** Our account of the original benchmark rests on reading its published source and documents, not on running it on the original hardware.
 
@@ -115,6 +180,6 @@ This section is a scaffold. The works below are from memory and every citation m
 
 ## 9 Conclusion and artifact availability
 
-A lookup-rate figure is only meaningful together with its access pattern, working set, cache state, concurrency and metric. Our factorial study quantifies how much each factor moves the number for one fixed workload (conclusions to be written from Section 5).
+A lookup-rate figure is only meaningful together with its access pattern, working set, cache state, concurrency and metric. Our factorial study quantifies how much each factor moves the number for one fixed workload. On one Apple-silicon laptop, memory-mapped lookups cost between 1.9 ns and 65.5 us depending on pattern and working-set size alone, positioned reads cost 320 to 340 ns when the file is cached, and procedural computation stays at 2 to 5 ns throughout. Ratios between figures from different regimes, such as the seven-orders-of-magnitude speed-ups in the case study, therefore measure the change of regime.
 
 The harness, build instructions, raw CSV and analysis scripts are available at https://github.com/prashant4nov/roombench under MIT OR Apache-2.0. The workload, toolchain and run script are fixed, and every result row carries the cache-control method used.

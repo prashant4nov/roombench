@@ -1,0 +1,541 @@
+rep,method,pattern,mode,threads,ws_mib,cache,cache_note,total_ops,wall_ns,ns_per_op_per_thread,mops_total,lat_p50_ns,lat_p99_ns,lat_p999_ns,bad,verify,xor
+1,proc,seq,tput,1,4,warm,n/a,4000000,14022750,3.51,285.251,NaN,NaN,NaN,0,true,4cae1b11a4c74e41
+1,mmap,seq,tput,1,4,warm,prewarmed,4000000,10320542,2.58,387.577,NaN,NaN,NaN,0,true,4cae1b11a4c74e41
+1,pread,seq,tput,1,4,warm,prewarmed,1000000,315538416,315.54,3.169,NaN,NaN,NaN,0,true,8c1eabf14fe546e3
+1,mmap,seq,tput,1,4,cold,none(run `sudo purge` first on macOS),200000,2811208,14.06,71.144,NaN,NaN,NaN,0,true,90e2b12df318937f
+1,pread,seq,tput,1,4,cold,none(run `sudo purge` first on macOS),200000,65736875,328.68,3.042,NaN,NaN,NaN,0,true,90e2b12df318937f
+1,proc,seq,tput,4,4,warm,n/a,4000000,2776875,2.78,1440.468,NaN,NaN,NaN,0,true,4d206693afec4cb8
+1,mmap,seq,tput,4,4,warm,prewarmed,4000000,2090584,2.09,1913.341,NaN,NaN,NaN,0,true,4d206693afec4cb8
+1,pread,seq,tput,4,4,warm,prewarmed,1000000,309225708,1236.90,3.234,NaN,NaN,NaN,0,true,5aebb7921a058521
+1,mmap,seq,tput,4,4,cold,none(run `sudo purge` first on macOS),200000,1912208,38.24,104.591,NaN,NaN,NaN,0,true,691230a9e305406d
+1,pread,seq,tput,4,4,cold,none(run `sudo purge` first on macOS),200000,84543375,1690.87,2.366,NaN,NaN,NaN,0,true,691230a9e305406d
+1,proc,seq,lat,1,4,warm,n/a,640000,4752083,7.43,134.678,6.5,7.8,9.1,0,true,c966d7e413cc5e44
+1,mmap,seq,lat,1,4,warm,prewarmed,640000,1946583,3.04,328.781,1.3,5.2,5.2,0,true,c966d7e413cc5e44
+1,pread,seq,lat,1,4,warm,prewarmed,640000,202788084,316.86,3.156,311.2,377.6,451.8,0,true,c966d7e413cc5e44
+1,mmap,seq,lat,1,4,cold,none(run `sudo purge` first on macOS),200000,3907417,19.54,51.185,2.6,23.4,5466.1,0,true,90e2b12df318937f
+1,pread,seq,lat,1,4,cold,none(run `sudo purge` first on macOS),200000,62662083,313.31,3.192,300.8,399.8,621.1,0,true,90e2b12df318937f
+1,proc,stride,tput,1,4,warm,n/a,4000000,8796958,2.20,454.703,NaN,NaN,NaN,0,true,701930e3c9ae01b4
+1,mmap,stride,tput,1,4,warm,prewarmed,4000000,8752166,2.19,457.030,NaN,NaN,NaN,0,true,701930e3c9ae01b4
+1,pread,stride,tput,1,4,warm,prewarmed,1000000,324241917,324.24,3.084,NaN,NaN,NaN,0,true,bb0d6e099b128dc1
+1,mmap,stride,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,10792000,539.60,1.853,NaN,NaN,NaN,0,true,701b5daf262c5dc3
+1,pread,stride,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,19153167,957.66,1.044,NaN,NaN,NaN,0,true,701b5daf262c5dc3
+1,proc,stride,tput,4,4,warm,n/a,4000000,2312792,2.31,1729.511,NaN,NaN,NaN,0,true,a996b36a844e3772
+1,mmap,stride,tput,4,4,warm,prewarmed,4000000,2323292,2.32,1721.695,NaN,NaN,NaN,0,true,a996b36a844e3772
+1,pread,stride,tput,4,4,warm,prewarmed,1000000,319257166,1277.03,3.132,NaN,NaN,NaN,0,true,7a6448cd62445393
+1,mmap,stride,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,8628750,1725.75,2.318,NaN,NaN,NaN,0,true,5a6de3aa3adca897
+1,pread,stride,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,15766333,3153.27,1.269,NaN,NaN,NaN,0,true,5a6de3aa3adca897
+1,proc,stride,lat,1,4,warm,n/a,640000,4776333,7.46,133.994,6.5,7.8,7.8,0,true,cfe4c8ca08a9e362
+1,mmap,stride,lat,1,4,warm,prewarmed,640000,7286542,11.39,87.833,9.1,29.9,74.2,0,true,cfe4c8ca08a9e362
+1,pread,stride,lat,1,4,warm,prewarmed,640000,212907333,332.67,3.006,325.5,401.0,544.3,0,true,cfe4c8ca08a9e362
+1,mmap,stride,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,15699542,784.98,1.274,99.0,21321.6,28013.0,0,true,701b5daf262c5dc3
+1,pread,stride,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,21598125,1079.91,0.926,403.7,20507.8,36238.3,0,true,701b5daf262c5dc3
+1,proc,rand,tput,1,4,warm,n/a,4000000,13912542,3.48,287.510,NaN,NaN,NaN,0,true,27b4a343dd66d416
+1,mmap,rand,tput,1,4,warm,prewarmed,4000000,14297334,3.57,279.772,NaN,NaN,NaN,0,true,27b4a343dd66d416
+1,pread,rand,tput,1,4,warm,prewarmed,1000000,339241208,339.24,2.948,NaN,NaN,NaN,0,true,c6a067001d89b6da
+1,mmap,rand,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,37246459,1862.32,0.537,NaN,NaN,NaN,0,true,99b3517ea6d65b95
+1,pread,rand,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,31540125,1577.01,0.634,NaN,NaN,NaN,0,true,99b3517ea6d65b95
+1,proc,rand,tput,4,4,warm,n/a,4000000,3676292,3.68,1088.053,NaN,NaN,NaN,0,true,5344fca36ad11135
+1,mmap,rand,tput,4,4,warm,prewarmed,4000000,3819791,3.82,1047.178,NaN,NaN,NaN,0,true,5344fca36ad11135
+1,pread,rand,tput,4,4,warm,prewarmed,1000000,315960583,1263.84,3.165,NaN,NaN,NaN,0,true,d70b4a15cc20eda0
+1,mmap,rand,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,7981000,1596.20,2.506,NaN,NaN,NaN,0,true,01af052e8ae94e24
+1,pread,rand,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,16141250,3228.25,1.239,NaN,NaN,NaN,0,true,01af052e8ae94e24
+1,proc,rand,lat,1,4,warm,n/a,640000,4866209,7.60,131.519,6.5,7.8,10.4,0,true,e315ff3753f29654
+1,mmap,rand,lat,1,4,warm,prewarmed,640000,6273917,9.80,102.010,9.1,16.9,26.0,0,true,e315ff3753f29654
+1,pread,rand,lat,1,4,warm,prewarmed,640000,216599875,338.44,2.955,334.6,410.2,524.8,0,true,e315ff3753f29654
+1,mmap,rand,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,33246875,1662.34,0.602,46.9,47812.5,127813.8,0,true,99b3517ea6d65b95
+1,pread,rand,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,34107333,1705.37,0.586,378.9,41174.5,106205.7,0,true,99b3517ea6d65b95
+1,proc,hot,tput,1,4,warm,n/a,4000000,18493083,4.62,216.297,NaN,NaN,NaN,0,true,737bacc5cfa3adac
+1,mmap,hot,tput,1,4,warm,prewarmed,4000000,18673292,4.67,214.210,NaN,NaN,NaN,0,true,737bacc5cfa3adac
+1,pread,hot,tput,1,4,warm,prewarmed,1000000,332325625,332.33,3.009,NaN,NaN,NaN,0,true,0ed291e4818313b6
+1,mmap,hot,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,27520084,1376.00,0.727,NaN,NaN,NaN,0,true,fd03c62a5fadefd5
+1,pread,hot,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,65989834,3299.49,0.303,NaN,NaN,NaN,0,true,fd03c62a5fadefd5
+1,proc,hot,tput,4,4,warm,n/a,4000000,8334125,8.33,479.954,NaN,NaN,NaN,0,true,29ec723c0597a77a
+1,mmap,hot,tput,4,4,warm,prewarmed,4000000,7516667,7.52,532.151,NaN,NaN,NaN,0,true,29ec723c0597a77a
+1,pread,hot,tput,4,4,warm,prewarmed,1000000,389159250,1556.64,2.570,NaN,NaN,NaN,0,true,23df8eedc54f72f1
+1,mmap,hot,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,9677917,1935.58,2.067,NaN,NaN,NaN,0,true,7897b7f6945a481d
+1,pread,hot,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,16379958,3275.99,1.221,NaN,NaN,NaN,0,true,7897b7f6945a481d
+1,proc,hot,lat,1,4,warm,n/a,640000,4922083,7.69,130.026,6.5,7.8,9.1,0,true,da8a8fe72df59d2d
+1,mmap,hot,lat,1,4,warm,prewarmed,640000,6239375,9.75,102.574,7.8,15.6,20.8,0,true,da8a8fe72df59d2d
+1,pread,hot,lat,1,4,warm,prewarmed,640000,221452209,346.02,2.890,341.2,450.5,1135.4,0,true,da8a8fe72df59d2d
+1,mmap,hot,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,34265500,1713.28,0.584,24.7,32449.2,48410.2,0,true,fd03c62a5fadefd5
+1,pread,hot,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,36501250,1825.06,0.548,351.6,25976.6,39019.5,0,true,fd03c62a5fadefd5
+1,proc,seq,tput,1,256,warm,n/a,4000000,8213583,2.05,486.998,NaN,NaN,NaN,0,true,67228680c1091096
+1,mmap,seq,tput,1,256,warm,prewarmed,4000000,7917084,1.98,505.237,NaN,NaN,NaN,0,true,67228680c1091096
+1,pread,seq,tput,1,256,warm,prewarmed,1000000,314269250,314.27,3.182,NaN,NaN,NaN,0,true,bebb3b249d80e276
+1,mmap,seq,tput,1,256,cold,none(run `sudo purge` first on macOS),200000,2949792,14.75,67.801,NaN,NaN,NaN,0,true,90e2b12df318937f
+1,pread,seq,tput,1,256,cold,none(run `sudo purge` first on macOS),200000,65725000,328.62,3.043,NaN,NaN,NaN,0,true,90e2b12df318937f
+1,proc,seq,tput,4,256,warm,n/a,4000000,3001500,3.00,1332.667,NaN,NaN,NaN,0,true,4863e8a34ae84d15
+1,mmap,seq,tput,4,256,warm,prewarmed,4000000,2529917,2.53,1581.080,NaN,NaN,NaN,0,true,4863e8a34ae84d15
+1,pread,seq,tput,4,256,warm,prewarmed,1000000,302899875,1211.60,3.301,NaN,NaN,NaN,0,true,6f6f94d7f125ca5b
+1,mmap,seq,tput,4,256,cold,none(run `sudo purge` first on macOS),200000,1383875,27.68,144.522,NaN,NaN,NaN,0,true,4158717beb4b614d
+1,pread,seq,tput,4,256,cold,none(run `sudo purge` first on macOS),200000,75632250,1512.64,2.644,NaN,NaN,NaN,0,true,4158717beb4b614d
+1,proc,seq,lat,1,256,warm,n/a,640000,4778000,7.47,133.947,6.5,7.8,9.1,0,true,e09ca43913538d1f
+1,mmap,seq,lat,1,256,warm,prewarmed,640000,1809000,2.83,353.787,1.3,3.9,5.2,0,true,e09ca43913538d1f
+1,pread,seq,lat,1,256,warm,prewarmed,640000,206611041,322.83,3.098,315.1,388.0,472.7,0,true,e09ca43913538d1f
+1,mmap,seq,lat,1,256,cold,none(run `sudo purge` first on macOS),200000,3378209,16.89,59.203,1.3,20.8,4959.6,0,true,90e2b12df318937f
+1,pread,seq,lat,1,256,cold,none(run `sudo purge` first on macOS),200000,66255500,331.28,3.019,324.2,382.8,773.4,0,true,90e2b12df318937f
+1,proc,stride,tput,1,256,warm,n/a,4000000,8823542,2.21,453.333,NaN,NaN,NaN,0,true,f55c26cc49d1ea3b
+1,mmap,stride,tput,1,256,warm,prewarmed,4000000,44618750,11.15,89.648,NaN,NaN,NaN,0,true,f55c26cc49d1ea3b
+1,pread,stride,tput,1,256,warm,prewarmed,1000000,415100375,415.10,2.409,NaN,NaN,NaN,0,true,e16428012c7804d0
+1,mmap,stride,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,231813292,11590.66,0.086,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+1,pread,stride,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,234235750,11711.79,0.085,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+1,proc,stride,tput,4,256,warm,n/a,4000000,2449750,2.45,1632.820,NaN,NaN,NaN,0,true,55c288d2cccaaebf
+1,mmap,stride,tput,4,256,warm,prewarmed,4000000,12640375,12.64,316.446,NaN,NaN,NaN,0,true,55c288d2cccaaebf
+1,pread,stride,tput,4,256,warm,prewarmed,1000000,314131125,1256.52,3.183,NaN,NaN,NaN,0,true,ffcd6292218a5811
+1,mmap,stride,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,156871667,31374.33,0.127,NaN,NaN,NaN,0,true,efec3dc7d6c80e3e
+1,pread,stride,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,141507208,28301.44,0.141,NaN,NaN,NaN,0,true,efec3dc7d6c80e3e
+1,proc,stride,lat,1,256,warm,n/a,640000,4715291,7.37,135.729,6.5,7.8,9.1,0,true,4fe04c5b3d6ed485
+1,mmap,stride,lat,1,256,warm,prewarmed,640000,63621958,99.41,10.059,97.7,109.4,174.5,0,true,4fe04c5b3d6ed485
+1,pread,stride,lat,1,256,warm,prewarmed,640000,266708792,416.73,2.400,414.1,500.0,546.9,0,true,4fe04c5b3d6ed485
+1,mmap,stride,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,233614250,11680.71,0.086,8093.8,30627.6,41636.7,0,true,ae7094984ffb9b71
+1,pread,stride,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,242730541,12136.53,0.082,8225.3,38326.8,50915.4,0,true,ae7094984ffb9b71
+1,proc,rand,tput,1,256,warm,n/a,4000000,12781500,3.20,312.952,NaN,NaN,NaN,0,true,9e2cdb606e93f9a7
+1,mmap,rand,tput,1,256,warm,prewarmed,4000000,44936125,11.23,89.015,NaN,NaN,NaN,0,true,9e2cdb606e93f9a7
+1,pread,rand,tput,1,256,warm,prewarmed,1000000,414471041,414.47,2.413,NaN,NaN,NaN,0,true,e7344c9b8e9e4dcc
+1,mmap,rand,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,1163140125,58157.01,0.017,NaN,NaN,NaN,0,true,c1e417e28ada5b5f
+1,pread,rand,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,1152443458,57622.17,0.017,NaN,NaN,NaN,0,true,c1e417e28ada5b5f
+1,proc,rand,tput,4,256,warm,n/a,4000000,3500125,3.50,1142.816,NaN,NaN,NaN,0,true,e233f0a89e4261ad
+1,mmap,rand,tput,4,256,warm,prewarmed,4000000,14845667,14.85,269.439,NaN,NaN,NaN,0,true,e233f0a89e4261ad
+1,pread,rand,tput,4,256,warm,prewarmed,1000000,312843166,1251.37,3.196,NaN,NaN,NaN,0,true,c799925cf825743d
+1,mmap,rand,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,332670416,66534.08,0.060,NaN,NaN,NaN,0,true,6d308e7abb56dcad
+1,pread,rand,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,328827208,65765.44,0.061,NaN,NaN,NaN,0,true,6d308e7abb56dcad
+1,proc,rand,lat,1,256,warm,n/a,640000,4443541,6.94,144.029,6.5,7.8,9.1,0,true,fc6de449bfa75069
+1,mmap,rand,lat,1,256,warm,prewarmed,640000,64042583,100.07,9.993,99.0,113.3,186.2,0,true,fc6de449bfa75069
+1,pread,rand,lat,1,256,warm,prewarmed,640000,270896417,423.28,2.363,418.0,511.7,567.7,0,true,fc6de449bfa75069
+1,mmap,rand,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,1173458375,58672.92,0.017,57748.7,117074.2,133437.5,0,true,c1e417e28ada5b5f
+1,pread,rand,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,1143151791,57157.59,0.017,54010.4,118481.8,136638.0,0,true,c1e417e28ada5b5f
+1,proc,hot,tput,1,256,warm,n/a,4000000,17915417,4.48,223.271,NaN,NaN,NaN,0,true,b5f8cd63079dcfd5
+1,mmap,hot,tput,1,256,warm,prewarmed,4000000,38333708,9.58,104.347,NaN,NaN,NaN,0,true,b5f8cd63079dcfd5
+1,pread,hot,tput,1,256,warm,prewarmed,1000000,376825959,376.83,2.654,NaN,NaN,NaN,0,true,2b6f02fbb2897aaa
+1,mmap,hot,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,426520125,21326.01,0.047,NaN,NaN,NaN,0,true,5e246a04c98b6a0b
+1,pread,hot,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,383085041,19154.25,0.052,NaN,NaN,NaN,0,true,5e246a04c98b6a0b
+1,proc,hot,tput,4,256,warm,n/a,4000000,5772167,5.77,692.981,NaN,NaN,NaN,0,true,4064ede0e0fc7d52
+1,mmap,hot,tput,4,256,warm,prewarmed,4000000,11994916,11.99,333.475,NaN,NaN,NaN,0,true,4064ede0e0fc7d52
+1,pread,hot,tput,4,256,warm,prewarmed,1000000,311526709,1246.11,3.210,NaN,NaN,NaN,0,true,f7593937a80e1f90
+1,mmap,hot,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,131435750,26287.15,0.152,NaN,NaN,NaN,0,true,b5ce6b2d18c53d0b
+1,pread,hot,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,149959500,29991.90,0.133,NaN,NaN,NaN,0,true,b5ce6b2d18c53d0b
+1,proc,hot,lat,1,256,warm,n/a,640000,4908875,7.67,130.376,6.5,7.8,10.4,0,true,caf00ee6a312686d
+1,mmap,hot,lat,1,256,warm,prewarmed,640000,30549833,47.73,20.949,43.0,96.4,108.1,0,true,caf00ee6a312686d
+1,pread,hot,lat,1,256,warm,prewarmed,640000,257330209,402.08,2.487,394.5,487.0,601.6,0,true,caf00ee6a312686d
+1,mmap,hot,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,456813209,22840.66,0.044,18191.4,112793.0,129527.3,0,true,5e246a04c98b6a0b
+1,pread,hot,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,453689916,22684.50,0.044,18686.2,109580.7,150257.8,0,true,5e246a04c98b6a0b
+1,proc,seq,tput,1,4096,warm,n/a,4000000,7610375,1.90,525.598,NaN,NaN,NaN,0,true,67228680c1091096
+1,mmap,seq,tput,1,4096,warm,prewarmed,4000000,52619458,13.15,76.018,NaN,NaN,NaN,0,true,67228680c1091096
+1,pread,seq,tput,1,4096,warm,prewarmed,1000000,332848791,332.85,3.004,NaN,NaN,NaN,0,true,bebb3b249d80e276
+1,mmap,seq,tput,1,4096,cold,none(run `sudo purge` first on macOS),200000,3972292,19.86,50.349,NaN,NaN,NaN,0,true,90e2b12df318937f
+1,pread,seq,tput,1,4096,cold,none(run `sudo purge` first on macOS),200000,65904791,329.52,3.035,NaN,NaN,NaN,0,true,90e2b12df318937f
+1,proc,seq,tput,4,4096,warm,n/a,4000000,2256834,2.26,1772.394,NaN,NaN,NaN,0,true,e9895339cbeaabe4
+1,mmap,seq,tput,4,4096,warm,prewarmed,4000000,43155583,43.16,92.688,NaN,NaN,NaN,0,true,e9895339cbeaabe4
+1,pread,seq,tput,4,4096,warm,prewarmed,1000000,308570250,1234.28,3.241,NaN,NaN,NaN,0,true,ae4d489416b1411e
+1,mmap,seq,tput,4,4096,cold,none(run `sudo purge` first on macOS),200000,2124667,42.49,94.132,NaN,NaN,NaN,0,true,db9ad25aed5e0f1a
+1,pread,seq,tput,4,4096,cold,none(run `sudo purge` first on macOS),200000,82771334,1655.43,2.416,NaN,NaN,NaN,0,true,db9ad25aed5e0f1a
+1,proc,seq,lat,1,4096,warm,n/a,640000,4605583,7.20,138.962,6.5,7.8,9.1,0,true,e09ca43913538d1f
+1,mmap,seq,lat,1,4096,warm,prewarmed,640000,10988500,17.17,58.243,1.3,28.7,5158.8,0,true,e09ca43913538d1f
+1,pread,seq,lat,1,4096,warm,prewarmed,640000,217569000,339.95,2.942,325.5,536.4,2326.8,0,true,e09ca43913538d1f
+1,mmap,seq,lat,1,4096,cold,none(run `sudo purge` first on macOS),200000,2765875,13.83,72.310,1.3,20.8,5326.8,0,true,90e2b12df318937f
+1,pread,seq,lat,1,4096,cold,none(run `sudo purge` first on macOS),200000,67045459,335.23,2.983,326.8,402.3,1194.0,0,true,90e2b12df318937f
+1,proc,stride,tput,1,4096,warm,n/a,4000000,8852458,2.21,451.852,NaN,NaN,NaN,0,true,360651dcffba9099
+1,mmap,stride,tput,1,4096,warm,prewarmed,4000000,53041004333,13260.25,0.075,NaN,NaN,NaN,0,true,360651dcffba9099
+1,pread,stride,tput,1,4096,warm,prewarmed,1000000,8334446834,8334.45,0.120,NaN,NaN,NaN,0,true,0b92613f4e28171f
+1,mmap,stride,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,259688917,12984.45,0.077,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+1,pread,stride,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,236979042,11848.95,0.084,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+1,proc,stride,tput,4,4096,warm,n/a,4000000,2394583,2.39,1670.437,NaN,NaN,NaN,0,true,fe599696386d6087
+1,mmap,stride,tput,4,4096,warm,prewarmed,4000000,27718530750,27718.53,0.144,NaN,NaN,NaN,0,true,fe599696386d6087
+1,pread,stride,tput,4,4096,warm,prewarmed,1000000,5295096166,21180.38,0.189,NaN,NaN,NaN,0,true,23038d8d263a2026
+1,mmap,stride,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,186576208,37315.24,0.107,NaN,NaN,NaN,0,true,205eef15ac623ca3
+1,pread,stride,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,185718958,37143.79,0.108,NaN,NaN,NaN,0,true,205eef15ac623ca3
+1,proc,stride,lat,1,4096,warm,n/a,640000,4460834,6.97,143.471,6.5,7.8,7.8,0,true,13881050863d81f0
+1,mmap,stride,lat,1,4096,warm,prewarmed,640000,7991466834,12486.67,0.080,7226.6,58911.4,129164.1,0,true,13881050863d81f0
+1,pread,stride,lat,1,4096,warm,prewarmed,640000,6184534875,9663.34,0.103,5886.7,33138.0,44472.7,0,true,13881050863d81f0
+1,mmap,stride,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,245892000,12294.60,0.081,8074.2,35707.0,52162.8,0,true,ae7094984ffb9b71
+1,pread,stride,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,240628541,12031.43,0.083,8209.7,30130.2,37708.3,0,true,ae7094984ffb9b71
+1,proc,rand,tput,1,4096,warm,n/a,4000000,12560625,3.14,318.455,NaN,NaN,NaN,0,true,f77efa722b1e89cc
+1,mmap,rand,tput,1,4096,warm,prewarmed,4000000,259903060167,64975.77,0.015,NaN,NaN,NaN,0,true,f77efa722b1e89cc
+1,pread,rand,tput,1,4096,warm,prewarmed,1000000,72580656334,72580.66,0.014,NaN,NaN,NaN,0,true,e1d37ee1805e4d35
+1,mmap,rand,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,2171121041,108556.05,0.009,NaN,NaN,NaN,0,true,c478ef2b8b045093
+1,pread,rand,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,2092642834,104632.14,0.010,NaN,NaN,NaN,0,true,c478ef2b8b045093
+1,proc,rand,tput,4,4096,warm,n/a,4000000,3662959,3.66,1092.013,NaN,NaN,NaN,0,true,4d54eaf29f2090ba
+1,mmap,rand,tput,4,4096,warm,prewarmed,4000000,90311072542,90311.07,0.044,NaN,NaN,NaN,0,true,4d54eaf29f2090ba
+1,pread,rand,tput,4,4096,warm,prewarmed,1000000,21849999250,87400.00,0.046,NaN,NaN,NaN,0,true,fe5ffb134e7a4d59
+1,mmap,rand,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,627186042,125437.21,0.032,NaN,NaN,NaN,0,true,d6856733cf51cb98
+1,pread,rand,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,627636417,125527.28,0.032,NaN,NaN,NaN,0,true,d6856733cf51cb98
+1,proc,rand,lat,1,4096,warm,n/a,640000,4490042,7.02,142.538,6.5,7.8,9.1,0,true,01b648d1ba7e482d
+1,mmap,rand,lat,1,4096,warm,prewarmed,640000,44029808917,68796.58,0.015,62351.6,208168.0,353291.7,0,true,01b648d1ba7e482d
+1,pread,rand,lat,1,4096,warm,prewarmed,640000,49640740583,77563.66,0.013,76649.7,118334.6,236744.8,0,true,01b648d1ba7e482d
+1,mmap,rand,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,2180445166,109022.26,0.009,106821.6,159320.3,174145.8,0,true,c478ef2b8b045093
+1,pread,rand,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,2274480667,113724.03,0.009,113294.3,152820.3,170759.1,0,true,c478ef2b8b045093
+1,proc,hot,tput,1,4096,warm,n/a,4000000,17650666,4.41,226.620,NaN,NaN,NaN,0,true,0a44e9aa96ecb15c
+1,mmap,hot,tput,1,4096,warm,prewarmed,4000000,61599001250,15399.75,0.065,NaN,NaN,NaN,0,true,0a44e9aa96ecb15c
+1,pread,hot,tput,1,4096,warm,prewarmed,1000000,50048957875,50048.96,0.020,NaN,NaN,NaN,0,true,1ba22da45cc4851b
+1,mmap,hot,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,1441978542,72098.93,0.014,NaN,NaN,NaN,0,true,d4383d0799edd04f
+1,pread,hot,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,1511355292,75567.76,0.013,NaN,NaN,NaN,0,true,d4383d0799edd04f
+1,proc,hot,tput,4,4096,warm,n/a,4000000,5744209,5.74,696.353,NaN,NaN,NaN,0,true,3ec2059ce4030a53
+1,mmap,hot,tput,4,4096,warm,prewarmed,4000000,17394970291,17394.97,0.230,NaN,NaN,NaN,0,true,3ec2059ce4030a53
+1,pread,hot,tput,4,4096,warm,prewarmed,1000000,12481065166,49924.26,0.080,NaN,NaN,NaN,0,true,934034bbdbaac927
+1,mmap,hot,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,376406750,75281.35,0.053,NaN,NaN,NaN,0,true,d1d94c9b1ffb60de
+1,pread,hot,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,372924375,74584.88,0.054,NaN,NaN,NaN,0,true,d1d94c9b1ffb60de
+1,proc,hot,lat,1,4096,warm,n/a,640000,4704875,7.35,136.029,6.5,7.8,10.4,0,true,73c39e987495fb18
+1,mmap,hot,lat,1,4096,warm,prewarmed,640000,8446220167,13197.22,0.076,10907.6,67287.8,167918.0,0,true,73c39e987495fb18
+1,pread,hot,lat,1,4096,warm,prewarmed,640000,27736865958,43338.85,0.023,42987.0,67429.7,116007.8,0,true,73c39e987495fb18
+1,mmap,hot,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,1374455041,68722.75,0.015,66255.2,147100.2,185463.5,0,true,d4383d0799edd04f
+1,pread,hot,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,1400154875,70007.74,0.014,68394.5,125809.9,143901.1,0,true,d4383d0799edd04f
+2,proc,seq,tput,1,4,warm,n/a,4000000,7647125,1.91,523.072,NaN,NaN,NaN,0,true,4cae1b11a4c74e41
+2,mmap,seq,tput,1,4,warm,prewarmed,4000000,7093125,1.77,563.926,NaN,NaN,NaN,0,true,4cae1b11a4c74e41
+2,pread,seq,tput,1,4,warm,prewarmed,1000000,318759750,318.76,3.137,NaN,NaN,NaN,0,true,8c1eabf14fe546e3
+2,mmap,seq,tput,1,4,cold,none(run `sudo purge` first on macOS),200000,4748917,23.74,42.115,NaN,NaN,NaN,0,true,90e2b12df318937f
+2,pread,seq,tput,1,4,cold,none(run `sudo purge` first on macOS),200000,67753417,338.77,2.952,NaN,NaN,NaN,0,true,90e2b12df318937f
+2,proc,seq,tput,4,4,warm,n/a,4000000,2627291,2.63,1522.481,NaN,NaN,NaN,0,true,4d206693afec4cb8
+2,mmap,seq,tput,4,4,warm,prewarmed,4000000,2825291,2.83,1415.783,NaN,NaN,NaN,0,true,4d206693afec4cb8
+2,pread,seq,tput,4,4,warm,prewarmed,1000000,329223708,1316.89,3.037,NaN,NaN,NaN,0,true,5aebb7921a058521
+2,mmap,seq,tput,4,4,cold,none(run `sudo purge` first on macOS),200000,1846792,36.94,108.296,NaN,NaN,NaN,0,true,691230a9e305406d
+2,pread,seq,tput,4,4,cold,none(run `sudo purge` first on macOS),200000,74440000,1488.80,2.687,NaN,NaN,NaN,0,true,691230a9e305406d
+2,proc,seq,lat,1,4,warm,n/a,640000,4621125,7.22,138.494,6.5,7.8,7.8,0,true,c966d7e413cc5e44
+2,mmap,seq,lat,1,4,warm,prewarmed,640000,1774792,2.77,360.606,1.3,5.2,5.2,0,true,c966d7e413cc5e44
+2,pread,seq,lat,1,4,warm,prewarmed,640000,204147083,318.98,3.135,311.2,373.7,446.6,0,true,c966d7e413cc5e44
+2,mmap,seq,lat,1,4,cold,none(run `sudo purge` first on macOS),200000,4424125,22.12,45.207,1.3,22.2,6457.0,0,true,90e2b12df318937f
+2,pread,seq,lat,1,4,cold,none(run `sudo purge` first on macOS),200000,67867709,339.34,2.947,328.1,514.3,2298.2,0,true,90e2b12df318937f
+2,proc,stride,tput,1,4,warm,n/a,4000000,9203500,2.30,434.617,NaN,NaN,NaN,0,true,701930e3c9ae01b4
+2,mmap,stride,tput,1,4,warm,prewarmed,4000000,8873334,2.22,450.789,NaN,NaN,NaN,0,true,701930e3c9ae01b4
+2,pread,stride,tput,1,4,warm,prewarmed,1000000,335671042,335.67,2.979,NaN,NaN,NaN,0,true,bb0d6e099b128dc1
+2,mmap,stride,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,13858833,692.94,1.443,NaN,NaN,NaN,0,true,701b5daf262c5dc3
+2,pread,stride,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,22539500,1126.97,0.887,NaN,NaN,NaN,0,true,701b5daf262c5dc3
+2,proc,stride,tput,4,4,warm,n/a,4000000,3001708,3.00,1332.575,NaN,NaN,NaN,0,true,a996b36a844e3772
+2,mmap,stride,tput,4,4,warm,prewarmed,4000000,3979209,3.98,1005.225,NaN,NaN,NaN,0,true,a996b36a844e3772
+2,pread,stride,tput,4,4,warm,prewarmed,1000000,388096042,1552.38,2.577,NaN,NaN,NaN,0,true,7a6448cd62445393
+2,mmap,stride,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,9726666,1945.33,2.056,NaN,NaN,NaN,0,true,5a6de3aa3adca897
+2,pread,stride,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,23502125,4700.43,0.851,NaN,NaN,NaN,0,true,5a6de3aa3adca897
+2,proc,stride,lat,1,4,warm,n/a,640000,11959584,18.69,53.514,6.5,11.7,1455.8,0,true,cfe4c8ca08a9e362
+2,mmap,stride,lat,1,4,warm,prewarmed,640000,10471500,16.36,61.118,9.1,109.4,420.6,0,true,cfe4c8ca08a9e362
+2,pread,stride,lat,1,4,warm,prewarmed,640000,247201250,386.25,2.589,369.8,733.1,2250.0,0,true,cfe4c8ca08a9e362
+2,mmap,stride,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,12934334,646.72,1.546,99.0,18320.3,19882.8,0,true,701b5daf262c5dc3
+2,pread,stride,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,21064500,1053.22,0.949,415.4,19630.2,24170.6,0,true,701b5daf262c5dc3
+2,proc,rand,tput,1,4,warm,n/a,4000000,14187917,3.55,281.930,NaN,NaN,NaN,0,true,27b4a343dd66d416
+2,mmap,rand,tput,1,4,warm,prewarmed,4000000,14045250,3.51,284.794,NaN,NaN,NaN,0,true,27b4a343dd66d416
+2,pread,rand,tput,1,4,warm,prewarmed,1000000,347270083,347.27,2.880,NaN,NaN,NaN,0,true,c6a067001d89b6da
+2,mmap,rand,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,34203834,1710.19,0.585,NaN,NaN,NaN,0,true,99b3517ea6d65b95
+2,pread,rand,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,33834125,1691.71,0.591,NaN,NaN,NaN,0,true,99b3517ea6d65b95
+2,proc,rand,tput,4,4,warm,n/a,4000000,4138083,4.14,966.631,NaN,NaN,NaN,0,true,5344fca36ad11135
+2,mmap,rand,tput,4,4,warm,prewarmed,4000000,4525750,4.53,883.831,NaN,NaN,NaN,0,true,5344fca36ad11135
+2,pread,rand,tput,4,4,warm,prewarmed,1000000,305956542,1223.83,3.268,NaN,NaN,NaN,0,true,d70b4a15cc20eda0
+2,mmap,rand,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,10075583,2015.12,1.985,NaN,NaN,NaN,0,true,01af052e8ae94e24
+2,pread,rand,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,16942000,3388.40,1.180,NaN,NaN,NaN,0,true,01af052e8ae94e24
+2,proc,rand,lat,1,4,warm,n/a,640000,4934000,7.71,129.712,6.5,7.8,13.0,0,true,e315ff3753f29654
+2,mmap,rand,lat,1,4,warm,prewarmed,640000,8298084,12.97,77.126,9.1,39.1,230.5,0,true,e315ff3753f29654
+2,pread,rand,lat,1,4,warm,prewarmed,640000,225861292,352.91,2.834,339.8,446.6,1670.6,0,true,e315ff3753f29654
+2,mmap,rand,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,30005500,1500.28,0.667,48.2,38152.3,94308.6,0,true,99b3517ea6d65b95
+2,pread,rand,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,42886000,2144.30,0.466,385.4,58100.3,128378.9,0,true,99b3517ea6d65b95
+2,proc,hot,tput,1,4,warm,n/a,4000000,19818083,4.95,201.836,NaN,NaN,NaN,0,true,737bacc5cfa3adac
+2,mmap,hot,tput,1,4,warm,prewarmed,4000000,20254667,5.06,197.485,NaN,NaN,NaN,0,true,737bacc5cfa3adac
+2,pread,hot,tput,1,4,warm,prewarmed,1000000,355015500,355.02,2.817,NaN,NaN,NaN,0,true,0ed291e4818313b6
+2,mmap,hot,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,31385917,1569.30,0.637,NaN,NaN,NaN,0,true,fd03c62a5fadefd5
+2,pread,hot,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,45511833,2275.59,0.439,NaN,NaN,NaN,0,true,fd03c62a5fadefd5
+2,proc,hot,tput,4,4,warm,n/a,4000000,5864583,5.86,682.060,NaN,NaN,NaN,0,true,29ec723c0597a77a
+2,mmap,hot,tput,4,4,warm,prewarmed,4000000,6546125,6.55,611.049,NaN,NaN,NaN,0,true,29ec723c0597a77a
+2,pread,hot,tput,4,4,warm,prewarmed,1000000,322109417,1288.44,3.105,NaN,NaN,NaN,0,true,23df8eedc54f72f1
+2,mmap,hot,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,9045292,1809.06,2.211,NaN,NaN,NaN,0,true,7897b7f6945a481d
+2,pread,hot,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,17117083,3423.42,1.168,NaN,NaN,NaN,0,true,7897b7f6945a481d
+2,proc,hot,lat,1,4,warm,n/a,640000,4981625,7.78,128.472,6.5,7.8,10.4,0,true,da8a8fe72df59d2d
+2,mmap,hot,lat,1,4,warm,prewarmed,640000,5633333,8.80,113.609,6.5,14.3,18.2,0,true,da8a8fe72df59d2d
+2,pread,hot,lat,1,4,warm,prewarmed,640000,221059333,345.41,2.895,337.2,415.4,566.4,0,true,da8a8fe72df59d2d
+2,mmap,hot,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,22393792,1119.69,0.893,27.3,21084.6,40738.3,0,true,fd03c62a5fadefd5
+2,pread,hot,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,33045459,1652.27,0.605,360.7,22066.4,41720.1,0,true,fd03c62a5fadefd5
+2,proc,seq,tput,1,256,warm,n/a,4000000,8103334,2.03,493.624,NaN,NaN,NaN,0,true,67228680c1091096
+2,mmap,seq,tput,1,256,warm,prewarmed,4000000,7659083,1.91,522.256,NaN,NaN,NaN,0,true,67228680c1091096
+2,pread,seq,tput,1,256,warm,prewarmed,1000000,320858917,320.86,3.117,NaN,NaN,NaN,0,true,bebb3b249d80e276
+2,mmap,seq,tput,1,256,cold,none(run `sudo purge` first on macOS),200000,5758750,28.79,34.730,NaN,NaN,NaN,0,true,90e2b12df318937f
+2,pread,seq,tput,1,256,cold,none(run `sudo purge` first on macOS),200000,67284375,336.42,2.972,NaN,NaN,NaN,0,true,90e2b12df318937f
+2,proc,seq,tput,4,256,warm,n/a,4000000,2567375,2.57,1558.012,NaN,NaN,NaN,0,true,4863e8a34ae84d15
+2,mmap,seq,tput,4,256,warm,prewarmed,4000000,2092917,2.09,1911.208,NaN,NaN,NaN,0,true,4863e8a34ae84d15
+2,pread,seq,tput,4,256,warm,prewarmed,1000000,301904541,1207.62,3.312,NaN,NaN,NaN,0,true,6f6f94d7f125ca5b
+2,mmap,seq,tput,4,256,cold,none(run `sudo purge` first on macOS),200000,1529125,30.58,130.794,NaN,NaN,NaN,0,true,4158717beb4b614d
+2,pread,seq,tput,4,256,cold,none(run `sudo purge` first on macOS),200000,84865416,1697.31,2.357,NaN,NaN,NaN,0,true,4158717beb4b614d
+2,proc,seq,lat,1,256,warm,n/a,640000,7430167,11.61,86.135,10.4,11.7,14.3,0,true,e09ca43913538d1f
+2,mmap,seq,lat,1,256,warm,prewarmed,640000,1763459,2.76,362.923,1.3,3.9,5.2,0,true,e09ca43913538d1f
+2,pread,seq,lat,1,256,warm,prewarmed,640000,210099917,328.28,3.046,315.1,569.0,1460.9,0,true,e09ca43913538d1f
+2,mmap,seq,lat,1,256,cold,none(run `sudo purge` first on macOS),200000,3819500,19.10,52.363,1.3,23.4,5442.7,0,true,90e2b12df318937f
+2,pread,seq,lat,1,256,cold,none(run `sudo purge` first on macOS),200000,66550541,332.75,3.005,322.9,405.0,1140.6,0,true,90e2b12df318937f
+2,proc,stride,tput,1,256,warm,n/a,4000000,8805750,2.20,454.249,NaN,NaN,NaN,0,true,f55c26cc49d1ea3b
+2,mmap,stride,tput,1,256,warm,prewarmed,4000000,46458709,11.61,86.098,NaN,NaN,NaN,0,true,f55c26cc49d1ea3b
+2,pread,stride,tput,1,256,warm,prewarmed,1000000,418643959,418.64,2.389,NaN,NaN,NaN,0,true,e16428012c7804d0
+2,mmap,stride,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,241565750,12078.29,0.083,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+2,pread,stride,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,274441458,13722.07,0.073,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+2,proc,stride,tput,4,256,warm,n/a,4000000,2537500,2.54,1576.355,NaN,NaN,NaN,0,true,55c288d2cccaaebf
+2,mmap,stride,tput,4,256,warm,prewarmed,4000000,13908375,13.91,287.597,NaN,NaN,NaN,0,true,55c288d2cccaaebf
+2,pread,stride,tput,4,256,warm,prewarmed,1000000,320074625,1280.30,3.124,NaN,NaN,NaN,0,true,ffcd6292218a5811
+2,mmap,stride,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,151636542,30327.31,0.132,NaN,NaN,NaN,0,true,efec3dc7d6c80e3e
+2,pread,stride,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,174765292,34953.06,0.114,NaN,NaN,NaN,0,true,efec3dc7d6c80e3e
+2,proc,stride,lat,1,256,warm,n/a,640000,4680375,7.31,136.741,6.5,7.8,9.1,0,true,4fe04c5b3d6ed485
+2,mmap,stride,lat,1,256,warm,prewarmed,640000,66399542,103.75,9.639,101.6,122.4,216.2,0,true,4fe04c5b3d6ed485
+2,pread,stride,lat,1,256,warm,prewarmed,640000,267552458,418.05,2.392,411.4,513.0,600.3,0,true,4fe04c5b3d6ed485
+2,mmap,stride,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,238663875,11933.19,0.084,8175.8,34286.4,64945.3,0,true,ae7094984ffb9b71
+2,pread,stride,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,262721667,13136.08,0.076,8962.2,42609.4,71890.6,0,true,ae7094984ffb9b71
+2,proc,rand,tput,1,256,warm,n/a,4000000,13091959,3.27,305.531,NaN,NaN,NaN,0,true,9e2cdb606e93f9a7
+2,mmap,rand,tput,1,256,warm,prewarmed,4000000,46852459,11.71,85.374,NaN,NaN,NaN,0,true,9e2cdb606e93f9a7
+2,pread,rand,tput,1,256,warm,prewarmed,1000000,420952084,420.95,2.376,NaN,NaN,NaN,0,true,e7344c9b8e9e4dcc
+2,mmap,rand,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,1264337500,63216.88,0.016,NaN,NaN,NaN,0,true,c1e417e28ada5b5f
+2,pread,rand,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,1819658709,90982.94,0.011,NaN,NaN,NaN,0,true,c1e417e28ada5b5f
+2,proc,rand,tput,4,256,warm,n/a,4000000,3887417,3.89,1028.961,NaN,NaN,NaN,0,true,e233f0a89e4261ad
+2,mmap,rand,tput,4,256,warm,prewarmed,4000000,19850250,19.85,201.509,NaN,NaN,NaN,0,true,e233f0a89e4261ad
+2,pread,rand,tput,4,256,warm,prewarmed,1000000,369921834,1479.69,2.703,NaN,NaN,NaN,0,true,c799925cf825743d
+2,mmap,rand,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,372198333,74439.67,0.054,NaN,NaN,NaN,0,true,6d308e7abb56dcad
+2,pread,rand,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,354551750,70910.35,0.056,NaN,NaN,NaN,0,true,6d308e7abb56dcad
+2,proc,rand,lat,1,256,warm,n/a,640000,4705750,7.35,136.004,6.5,7.8,9.1,0,true,fc6de449bfa75069
+2,mmap,rand,lat,1,256,warm,prewarmed,640000,64402458,100.63,9.938,99.0,117.2,184.9,0,true,fc6de449bfa75069
+2,pread,rand,lat,1,256,warm,prewarmed,640000,276038000,431.31,2.319,421.9,510.4,585.9,0,true,fc6de449bfa75069
+2,mmap,rand,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,1315488708,65774.44,0.015,58903.7,177026.1,214128.9,0,true,c1e417e28ada5b5f
+2,pread,rand,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,1453789250,72689.46,0.014,63631.5,205640.6,359575.5,0,true,c1e417e28ada5b5f
+2,proc,hot,tput,1,256,warm,n/a,4000000,19550791,4.89,204.595,NaN,NaN,NaN,0,true,b5f8cd63079dcfd5
+2,mmap,hot,tput,1,256,warm,prewarmed,4000000,42971792,10.74,93.084,NaN,NaN,NaN,0,true,b5f8cd63079dcfd5
+2,pread,hot,tput,1,256,warm,prewarmed,1000000,417151958,417.15,2.397,NaN,NaN,NaN,0,true,2b6f02fbb2897aaa
+2,mmap,hot,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,471634959,23581.75,0.042,NaN,NaN,NaN,0,true,5e246a04c98b6a0b
+2,pread,hot,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,3380066292,169003.31,0.006,NaN,NaN,NaN,0,true,5e246a04c98b6a0b
+2,proc,hot,tput,4,256,warm,n/a,4000000,6476500,6.48,617.618,NaN,NaN,NaN,0,true,4064ede0e0fc7d52
+2,mmap,hot,tput,4,256,warm,prewarmed,4000000,13044000,13.04,306.654,NaN,NaN,NaN,0,true,4064ede0e0fc7d52
+2,pread,hot,tput,4,256,warm,prewarmed,1000000,368565583,1474.26,2.713,NaN,NaN,NaN,0,true,f7593937a80e1f90
+2,mmap,hot,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,169409667,33881.93,0.118,NaN,NaN,NaN,0,true,b5ce6b2d18c53d0b
+2,pread,hot,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,112942791,22588.56,0.177,NaN,NaN,NaN,0,true,b5ce6b2d18c53d0b
+2,proc,hot,lat,1,256,warm,n/a,640000,4838167,7.56,132.282,6.5,7.8,9.1,0,true,caf00ee6a312686d
+2,mmap,hot,lat,1,256,warm,prewarmed,640000,33320250,52.06,19.208,48.2,97.7,109.4,0,true,caf00ee6a312686d
+2,pread,hot,lat,1,256,warm,prewarmed,640000,272743083,426.16,2.347,415.4,569.0,1579.4,0,true,caf00ee6a312686d
+2,mmap,hot,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,465321000,23266.05,0.043,18768.2,98286.5,125631.5,0,true,5e246a04c98b6a0b
+2,pread,hot,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,458364042,22918.20,0.044,18579.4,129460.9,161029.9,0,true,5e246a04c98b6a0b
+2,proc,seq,tput,1,4096,warm,n/a,4000000,7907083,1.98,505.876,NaN,NaN,NaN,0,true,67228680c1091096
+2,mmap,seq,tput,1,4096,warm,prewarmed,4000000,59375917,14.84,67.367,NaN,NaN,NaN,0,true,67228680c1091096
+2,pread,seq,tput,1,4096,warm,prewarmed,1000000,358261458,358.26,2.791,NaN,NaN,NaN,0,true,bebb3b249d80e276
+2,mmap,seq,tput,1,4096,cold,none(run `sudo purge` first on macOS),200000,2471500,12.36,80.923,NaN,NaN,NaN,0,true,90e2b12df318937f
+2,pread,seq,tput,1,4096,cold,none(run `sudo purge` first on macOS),200000,67254333,336.27,2.974,NaN,NaN,NaN,0,true,90e2b12df318937f
+2,proc,seq,tput,4,4096,warm,n/a,4000000,2656958,2.66,1505.481,NaN,NaN,NaN,0,true,e9895339cbeaabe4
+2,mmap,seq,tput,4,4096,warm,prewarmed,4000000,40483125,40.48,98.807,NaN,NaN,NaN,0,true,e9895339cbeaabe4
+2,pread,seq,tput,4,4096,warm,prewarmed,1000000,660945000,2643.78,1.513,NaN,NaN,NaN,0,true,ae4d489416b1411e
+2,mmap,seq,tput,4,4096,cold,none(run `sudo purge` first on macOS),200000,1533250,30.66,130.442,NaN,NaN,NaN,0,true,db9ad25aed5e0f1a
+2,pread,seq,tput,4,4096,cold,none(run `sudo purge` first on macOS),200000,99479083,1989.58,2.010,NaN,NaN,NaN,0,true,db9ad25aed5e0f1a
+2,proc,seq,lat,1,4096,warm,n/a,640000,4756833,7.43,134.543,6.5,7.8,9.1,0,true,e09ca43913538d1f
+2,mmap,seq,lat,1,4096,warm,prewarmed,640000,8411209,13.14,76.089,1.3,26.0,5048.2,0,true,e09ca43913538d1f
+2,pread,seq,lat,1,4096,warm,prewarmed,640000,215919458,337.37,2.964,326.8,518.2,1441.4,0,true,e09ca43913538d1f
+2,mmap,seq,lat,1,4096,cold,none(run `sudo purge` first on macOS),200000,3543084,17.72,56.448,1.3,23.4,5087.2,0,true,90e2b12df318937f
+2,pread,seq,lat,1,4096,cold,none(run `sudo purge` first on macOS),200000,65864292,329.32,3.037,324.2,368.5,868.5,0,true,90e2b12df318937f
+2,proc,stride,tput,1,4096,warm,n/a,4000000,8934125,2.23,447.722,NaN,NaN,NaN,0,true,360651dcffba9099
+2,mmap,stride,tput,1,4096,warm,prewarmed,4000000,66249316083,16562.33,0.060,NaN,NaN,NaN,0,true,360651dcffba9099
+2,pread,stride,tput,1,4096,warm,prewarmed,1000000,13175176584,13175.18,0.076,NaN,NaN,NaN,0,true,0b92613f4e28171f
+2,mmap,stride,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,240037458,12001.87,0.083,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+2,pread,stride,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,251859708,12592.99,0.079,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+2,proc,stride,tput,4,4096,warm,n/a,4000000,2417917,2.42,1654.317,NaN,NaN,NaN,0,true,fe599696386d6087
+2,mmap,stride,tput,4,4096,warm,prewarmed,4000000,29279534000,29279.53,0.137,NaN,NaN,NaN,0,true,fe599696386d6087
+2,pread,stride,tput,4,4096,warm,prewarmed,1000000,6475202625,25900.81,0.154,NaN,NaN,NaN,0,true,23038d8d263a2026
+2,mmap,stride,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,183461750,36692.35,0.109,NaN,NaN,NaN,0,true,205eef15ac623ca3
+2,pread,stride,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,192044292,38408.86,0.104,NaN,NaN,NaN,0,true,205eef15ac623ca3
+2,proc,stride,lat,1,4096,warm,n/a,640000,4682500,7.32,136.679,6.5,7.8,9.1,0,true,13881050863d81f0
+2,mmap,stride,lat,1,4096,warm,prewarmed,640000,10563005667,16504.70,0.061,11356.8,59597.7,159212.2,0,true,13881050863d81f0
+2,pread,stride,lat,1,4096,warm,prewarmed,640000,10091704417,15768.29,0.063,11058.6,41261.7,87166.7,0,true,13881050863d81f0
+2,mmap,stride,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,287323458,14366.17,0.070,8639.3,59570.3,69795.6,0,true,ae7094984ffb9b71
+2,pread,stride,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,256989375,12849.47,0.078,8710.9,42265.6,46632.8,0,true,ae7094984ffb9b71
+2,proc,rand,tput,1,4096,warm,n/a,4000000,13204166,3.30,302.935,NaN,NaN,NaN,0,true,f77efa722b1e89cc
+2,mmap,rand,tput,1,4096,warm,prewarmed,4000000,291533116083,72883.28,0.014,NaN,NaN,NaN,0,true,f77efa722b1e89cc
+2,pread,rand,tput,1,4096,warm,prewarmed,1000000,79545299042,79545.30,0.013,NaN,NaN,NaN,0,true,e1d37ee1805e4d35
+2,mmap,rand,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,2070634292,103531.71,0.010,NaN,NaN,NaN,0,true,c478ef2b8b045093
+2,pread,rand,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,2110032375,105501.62,0.009,NaN,NaN,NaN,0,true,c478ef2b8b045093
+2,proc,rand,tput,4,4096,warm,n/a,4000000,3749458,3.75,1066.821,NaN,NaN,NaN,0,true,4d54eaf29f2090ba
+2,mmap,rand,tput,4,4096,warm,prewarmed,4000000,85945581750,85945.58,0.047,NaN,NaN,NaN,0,true,4d54eaf29f2090ba
+2,pread,rand,tput,4,4096,warm,prewarmed,1000000,20203537000,80814.15,0.049,NaN,NaN,NaN,0,true,fe5ffb134e7a4d59
+2,mmap,rand,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,651166792,130233.36,0.031,NaN,NaN,NaN,0,true,d6856733cf51cb98
+2,pread,rand,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,607268708,121453.74,0.033,NaN,NaN,NaN,0,true,d6856733cf51cb98
+2,proc,rand,lat,1,4096,warm,n/a,640000,4478250,7.00,142.913,6.5,7.8,9.1,0,true,01b648d1ba7e482d
+2,mmap,rand,lat,1,4096,warm,prewarmed,640000,42379035875,66217.24,0.015,60234.4,189730.5,366154.9,0,true,01b648d1ba7e482d
+2,pread,rand,lat,1,4096,warm,prewarmed,640000,43252762750,67582.44,0.015,66457.0,96156.2,427281.2,0,true,01b648d1ba7e482d
+2,mmap,rand,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,2338400750,116920.04,0.009,112453.1,204281.2,263062.5,0,true,c478ef2b8b045093
+2,pread,rand,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,2191769042,109588.45,0.009,109066.4,168440.1,197751.3,0,true,c478ef2b8b045093
+2,proc,hot,tput,1,4096,warm,n/a,4000000,18840542,4.71,212.308,NaN,NaN,NaN,0,true,0a44e9aa96ecb15c
+2,mmap,hot,tput,1,4096,warm,prewarmed,4000000,64553524291,16138.38,0.062,NaN,NaN,NaN,0,true,0a44e9aa96ecb15c
+2,pread,hot,tput,1,4096,warm,prewarmed,1000000,48996885667,48996.89,0.020,NaN,NaN,NaN,0,true,1ba22da45cc4851b
+2,mmap,hot,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,1619245709,80962.29,0.012,NaN,NaN,NaN,0,true,d4383d0799edd04f
+2,pread,hot,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,1625097500,81254.88,0.012,NaN,NaN,NaN,0,true,d4383d0799edd04f
+2,proc,hot,tput,4,4096,warm,n/a,4000000,5281042,5.28,757.426,NaN,NaN,NaN,0,true,3ec2059ce4030a53
+2,mmap,hot,tput,4,4096,warm,prewarmed,4000000,13564238667,13564.24,0.295,NaN,NaN,NaN,0,true,3ec2059ce4030a53
+2,pread,hot,tput,4,4096,warm,prewarmed,1000000,12243472709,48973.89,0.082,NaN,NaN,NaN,0,true,934034bbdbaac927
+2,mmap,hot,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,483128208,96625.64,0.041,NaN,NaN,NaN,0,true,d1d94c9b1ffb60de
+2,pread,hot,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,446107709,89221.54,0.045,NaN,NaN,NaN,0,true,d1d94c9b1ffb60de
+2,proc,hot,lat,1,4096,warm,n/a,640000,4529958,7.08,141.282,6.5,7.8,9.1,0,true,73c39e987495fb18
+2,mmap,hot,lat,1,4096,warm,prewarmed,640000,8357518000,13058.62,0.077,10808.6,71644.5,134217.5,0,true,73c39e987495fb18
+2,pread,hot,lat,1,4096,warm,prewarmed,640000,29986521834,46853.94,0.021,47153.6,82886.7,175415.3,0,true,73c39e987495fb18
+2,mmap,hot,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,1642870125,82143.51,0.012,78341.2,149309.9,168595.0,0,true,d4383d0799edd04f
+2,pread,hot,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,1641327125,82066.36,0.012,76976.6,178014.3,197545.6,0,true,d4383d0799edd04f
+3,proc,seq,tput,1,4,warm,n/a,4000000,7524792,1.88,531.576,NaN,NaN,NaN,0,true,4cae1b11a4c74e41
+3,mmap,seq,tput,1,4,warm,prewarmed,4000000,7410000,1.85,539.811,NaN,NaN,NaN,0,true,4cae1b11a4c74e41
+3,pread,seq,tput,1,4,warm,prewarmed,1000000,320095667,320.10,3.124,NaN,NaN,NaN,0,true,8c1eabf14fe546e3
+3,mmap,seq,tput,1,4,cold,none(run `sudo purge` first on macOS),200000,3910667,19.55,51.142,NaN,NaN,NaN,0,true,90e2b12df318937f
+3,pread,seq,tput,1,4,cold,none(run `sudo purge` first on macOS),200000,66501708,332.51,3.007,NaN,NaN,NaN,0,true,90e2b12df318937f
+3,proc,seq,tput,4,4,warm,n/a,4000000,2734708,2.73,1462.679,NaN,NaN,NaN,0,true,4d206693afec4cb8
+3,mmap,seq,tput,4,4,warm,prewarmed,4000000,2048833,2.05,1952.331,NaN,NaN,NaN,0,true,4d206693afec4cb8
+3,pread,seq,tput,4,4,warm,prewarmed,1000000,320610583,1282.44,3.119,NaN,NaN,NaN,0,true,5aebb7921a058521
+3,mmap,seq,tput,4,4,cold,none(run `sudo purge` first on macOS),200000,2492334,49.85,80.246,NaN,NaN,NaN,0,true,691230a9e305406d
+3,pread,seq,tput,4,4,cold,none(run `sudo purge` first on macOS),200000,85608042,1712.16,2.336,NaN,NaN,NaN,0,true,691230a9e305406d
+3,proc,seq,lat,1,4,warm,n/a,640000,4788542,7.48,133.652,6.5,7.8,10.4,0,true,c966d7e413cc5e44
+3,mmap,seq,lat,1,4,warm,prewarmed,640000,1740333,2.72,367.746,1.3,3.9,5.2,0,true,c966d7e413cc5e44
+3,pread,seq,lat,1,4,warm,prewarmed,640000,206734167,323.02,3.096,317.7,384.1,505.2,0,true,c966d7e413cc5e44
+3,mmap,seq,lat,1,4,cold,none(run `sudo purge` first on macOS),200000,3309750,16.55,60.428,1.3,23.4,5348.9,0,true,90e2b12df318937f
+3,pread,seq,lat,1,4,cold,none(run `sudo purge` first on macOS),200000,66642375,333.21,3.001,324.2,359.4,1464.8,0,true,90e2b12df318937f
+3,proc,stride,tput,1,4,warm,n/a,4000000,8804041,2.20,454.337,NaN,NaN,NaN,0,true,701930e3c9ae01b4
+3,mmap,stride,tput,1,4,warm,prewarmed,4000000,8737833,2.18,457.779,NaN,NaN,NaN,0,true,701930e3c9ae01b4
+3,pread,stride,tput,1,4,warm,prewarmed,1000000,327582250,327.58,3.053,NaN,NaN,NaN,0,true,bb0d6e099b128dc1
+3,mmap,stride,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,22271375,1113.57,0.898,NaN,NaN,NaN,0,true,701b5daf262c5dc3
+3,pread,stride,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,29793000,1489.65,0.671,NaN,NaN,NaN,0,true,701b5daf262c5dc3
+3,proc,stride,tput,4,4,warm,n/a,4000000,2826000,2.83,1415.428,NaN,NaN,NaN,0,true,a996b36a844e3772
+3,mmap,stride,tput,4,4,warm,prewarmed,4000000,3510250,3.51,1139.520,NaN,NaN,NaN,0,true,a996b36a844e3772
+3,pread,stride,tput,4,4,warm,prewarmed,1000000,364379417,1457.52,2.744,NaN,NaN,NaN,0,true,7a6448cd62445393
+3,mmap,stride,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,11979375,2395.88,1.670,NaN,NaN,NaN,0,true,5a6de3aa3adca897
+3,pread,stride,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,20594375,4118.88,0.971,NaN,NaN,NaN,0,true,5a6de3aa3adca897
+3,proc,stride,lat,1,4,warm,n/a,640000,4755250,7.43,134.588,6.5,7.8,7.8,0,true,cfe4c8ca08a9e362
+3,mmap,stride,lat,1,4,warm,prewarmed,640000,7122541,11.13,89.856,9.1,28.7,50.8,0,true,cfe4c8ca08a9e362
+3,pread,stride,lat,1,4,warm,prewarmed,640000,217711750,340.17,2.940,335.9,414.1,787.8,0,true,cfe4c8ca08a9e362
+3,mmap,stride,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,20791209,1039.56,0.962,96.4,31893.2,45197.9,0,true,701b5daf262c5dc3
+3,pread,stride,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,24045291,1202.26,0.832,401.1,25071.6,43630.2,0,true,701b5daf262c5dc3
+3,proc,rand,tput,1,4,warm,n/a,4000000,13814542,3.45,289.550,NaN,NaN,NaN,0,true,27b4a343dd66d416
+3,mmap,rand,tput,1,4,warm,prewarmed,4000000,13657333,3.41,292.883,NaN,NaN,NaN,0,true,27b4a343dd66d416
+3,pread,rand,tput,1,4,warm,prewarmed,1000000,333757208,333.76,2.996,NaN,NaN,NaN,0,true,c6a067001d89b6da
+3,mmap,rand,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,34297500,1714.88,0.583,NaN,NaN,NaN,0,true,99b3517ea6d65b95
+3,pread,rand,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,38813000,1940.65,0.515,NaN,NaN,NaN,0,true,99b3517ea6d65b95
+3,proc,rand,tput,4,4,warm,n/a,4000000,5261125,5.26,760.294,NaN,NaN,NaN,0,true,5344fca36ad11135
+3,mmap,rand,tput,4,4,warm,prewarmed,4000000,5781334,5.78,691.882,NaN,NaN,NaN,0,true,5344fca36ad11135
+3,pread,rand,tput,4,4,warm,prewarmed,1000000,353293833,1413.18,2.831,NaN,NaN,NaN,0,true,d70b4a15cc20eda0
+3,mmap,rand,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,9612167,1922.43,2.081,NaN,NaN,NaN,0,true,01af052e8ae94e24
+3,pread,rand,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,18985166,3797.03,1.053,NaN,NaN,NaN,0,true,01af052e8ae94e24
+3,proc,rand,lat,1,4,warm,n/a,640000,4817958,7.53,132.836,6.5,7.8,9.1,0,true,e315ff3753f29654
+3,mmap,rand,lat,1,4,warm,prewarmed,640000,8243625,12.88,77.636,10.4,26.0,36.4,0,true,e315ff3753f29654
+3,pread,rand,lat,1,4,warm,prewarmed,640000,215496292,336.71,2.970,332.0,403.7,539.1,0,true,e315ff3753f29654
+3,mmap,rand,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,35375625,1768.78,0.565,44.2,54708.3,103834.6,0,true,99b3517ea6d65b95
+3,pread,rand,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,43107083,2155.35,0.464,377.6,65971.4,114351.6,0,true,99b3517ea6d65b95
+3,proc,hot,tput,1,4,warm,n/a,4000000,19586417,4.90,204.223,NaN,NaN,NaN,0,true,737bacc5cfa3adac
+3,mmap,hot,tput,1,4,warm,prewarmed,4000000,18295417,4.57,218.634,NaN,NaN,NaN,0,true,737bacc5cfa3adac
+3,pread,hot,tput,1,4,warm,prewarmed,1000000,334909292,334.91,2.986,NaN,NaN,NaN,0,true,0ed291e4818313b6
+3,mmap,hot,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,46687416,2334.37,0.428,NaN,NaN,NaN,0,true,fd03c62a5fadefd5
+3,pread,hot,tput,1,4,cold,none(run `sudo purge` first on macOS),20000,35647500,1782.38,0.561,NaN,NaN,NaN,0,true,fd03c62a5fadefd5
+3,proc,hot,tput,4,4,warm,n/a,4000000,5303375,5.30,754.237,NaN,NaN,NaN,0,true,29ec723c0597a77a
+3,mmap,hot,tput,4,4,warm,prewarmed,4000000,4918959,4.92,813.180,NaN,NaN,NaN,0,true,29ec723c0597a77a
+3,pread,hot,tput,4,4,warm,prewarmed,1000000,305508250,1222.03,3.273,NaN,NaN,NaN,0,true,23df8eedc54f72f1
+3,mmap,hot,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,11158750,2231.75,1.792,NaN,NaN,NaN,0,true,7897b7f6945a481d
+3,pread,hot,tput,4,4,cold,none(run `sudo purge` first on macOS),20000,18173083,3634.62,1.101,NaN,NaN,NaN,0,true,7897b7f6945a481d
+3,proc,hot,lat,1,4,warm,n/a,640000,4892917,7.65,130.801,6.5,7.8,9.1,0,true,da8a8fe72df59d2d
+3,mmap,hot,lat,1,4,warm,prewarmed,640000,5913333,9.24,108.230,7.8,15.6,19.5,0,true,da8a8fe72df59d2d
+3,pread,hot,lat,1,4,warm,prewarmed,640000,218163917,340.88,2.934,333.3,403.6,537.8,0,true,da8a8fe72df59d2d
+3,mmap,hot,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,32219833,1610.99,0.621,23.4,24398.4,49751.3,0,true,fd03c62a5fadefd5
+3,pread,hot,lat,1,4,cold,none(run `sudo purge` first on macOS),20000,32449917,1622.50,0.616,351.6,20553.4,35247.4,0,true,fd03c62a5fadefd5
+3,proc,seq,tput,1,256,warm,n/a,4000000,8235458,2.06,485.705,NaN,NaN,NaN,0,true,67228680c1091096
+3,mmap,seq,tput,1,256,warm,prewarmed,4000000,7711709,1.93,518.692,NaN,NaN,NaN,0,true,67228680c1091096
+3,pread,seq,tput,1,256,warm,prewarmed,1000000,319925833,319.93,3.126,NaN,NaN,NaN,0,true,bebb3b249d80e276
+3,mmap,seq,tput,1,256,cold,none(run `sudo purge` first on macOS),200000,2990500,14.95,66.878,NaN,NaN,NaN,0,true,90e2b12df318937f
+3,pread,seq,tput,1,256,cold,none(run `sudo purge` first on macOS),200000,65522166,327.61,3.052,NaN,NaN,NaN,0,true,90e2b12df318937f
+3,proc,seq,tput,4,256,warm,n/a,4000000,2785750,2.79,1435.879,NaN,NaN,NaN,0,true,4863e8a34ae84d15
+3,mmap,seq,tput,4,256,warm,prewarmed,4000000,2284875,2.28,1750.643,NaN,NaN,NaN,0,true,4863e8a34ae84d15
+3,pread,seq,tput,4,256,warm,prewarmed,1000000,307438167,1229.75,3.253,NaN,NaN,NaN,0,true,6f6f94d7f125ca5b
+3,mmap,seq,tput,4,256,cold,none(run `sudo purge` first on macOS),200000,2229416,44.59,89.710,NaN,NaN,NaN,0,true,4158717beb4b614d
+3,pread,seq,tput,4,256,cold,none(run `sudo purge` first on macOS),200000,74772875,1495.46,2.675,NaN,NaN,NaN,0,true,4158717beb4b614d
+3,proc,seq,lat,1,256,warm,n/a,640000,4770167,7.45,134.167,6.5,7.8,9.1,0,true,e09ca43913538d1f
+3,mmap,seq,lat,1,256,warm,prewarmed,640000,1790500,2.80,357.442,1.3,5.2,5.2,0,true,e09ca43913538d1f
+3,pread,seq,lat,1,256,warm,prewarmed,640000,205497750,321.09,3.114,312.5,406.2,493.5,0,true,e09ca43913538d1f
+3,mmap,seq,lat,1,256,cold,none(run `sudo purge` first on macOS),200000,3864417,19.32,51.754,1.3,23.4,6972.7,0,true,90e2b12df318937f
+3,pread,seq,lat,1,256,cold,none(run `sudo purge` first on macOS),200000,66065083,330.33,3.027,321.6,420.6,1205.7,0,true,90e2b12df318937f
+3,proc,stride,tput,1,256,warm,n/a,4000000,8901083,2.23,449.384,NaN,NaN,NaN,0,true,f55c26cc49d1ea3b
+3,mmap,stride,tput,1,256,warm,prewarmed,4000000,45196167,11.30,88.503,NaN,NaN,NaN,0,true,f55c26cc49d1ea3b
+3,pread,stride,tput,1,256,warm,prewarmed,1000000,428822250,428.82,2.332,NaN,NaN,NaN,0,true,e16428012c7804d0
+3,mmap,stride,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,299812833,14990.64,0.067,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+3,pread,stride,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,270303917,13515.20,0.074,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+3,proc,stride,tput,4,256,warm,n/a,4000000,2537541,2.54,1576.329,NaN,NaN,NaN,0,true,55c288d2cccaaebf
+3,mmap,stride,tput,4,256,warm,prewarmed,4000000,13324500,13.32,300.199,NaN,NaN,NaN,0,true,55c288d2cccaaebf
+3,pread,stride,tput,4,256,warm,prewarmed,1000000,312582917,1250.33,3.199,NaN,NaN,NaN,0,true,ffcd6292218a5811
+3,mmap,stride,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,185287625,37057.53,0.108,NaN,NaN,NaN,0,true,efec3dc7d6c80e3e
+3,pread,stride,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,173930542,34786.11,0.115,NaN,NaN,NaN,0,true,efec3dc7d6c80e3e
+3,proc,stride,lat,1,256,warm,n/a,640000,4689042,7.33,136.488,6.5,7.8,7.8,0,true,4fe04c5b3d6ed485
+3,mmap,stride,lat,1,256,warm,prewarmed,640000,65475208,102.31,9.775,100.3,115.9,192.7,0,true,4fe04c5b3d6ed485
+3,pread,stride,lat,1,256,warm,prewarmed,640000,267591208,418.11,2.392,415.3,511.7,549.5,0,true,4fe04c5b3d6ed485
+3,mmap,stride,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,259294167,12964.71,0.077,8362.0,40660.2,48283.9,0,true,ae7094984ffb9b71
+3,pread,stride,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,244574875,12228.74,0.082,8306.0,30790.4,37420.6,0,true,ae7094984ffb9b71
+3,proc,rand,tput,1,256,warm,n/a,4000000,13400833,3.35,298.489,NaN,NaN,NaN,0,true,9e2cdb606e93f9a7
+3,mmap,rand,tput,1,256,warm,prewarmed,4000000,47904083,11.98,83.500,NaN,NaN,NaN,0,true,9e2cdb606e93f9a7
+3,pread,rand,tput,1,256,warm,prewarmed,1000000,418243167,418.24,2.391,NaN,NaN,NaN,0,true,e7344c9b8e9e4dcc
+3,mmap,rand,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,1518132417,75906.62,0.013,NaN,NaN,NaN,0,true,c1e417e28ada5b5f
+3,pread,rand,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,1499093875,74954.69,0.013,NaN,NaN,NaN,0,true,c1e417e28ada5b5f
+3,proc,rand,tput,4,256,warm,n/a,4000000,3812875,3.81,1049.077,NaN,NaN,NaN,0,true,e233f0a89e4261ad
+3,mmap,rand,tput,4,256,warm,prewarmed,4000000,15106834,15.11,264.781,NaN,NaN,NaN,0,true,e233f0a89e4261ad
+3,pread,rand,tput,4,256,warm,prewarmed,1000000,314781500,1259.13,3.177,NaN,NaN,NaN,0,true,c799925cf825743d
+3,mmap,rand,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,413897959,82779.59,0.048,NaN,NaN,NaN,0,true,6d308e7abb56dcad
+3,pread,rand,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,388684667,77736.93,0.051,NaN,NaN,NaN,0,true,6d308e7abb56dcad
+3,proc,rand,lat,1,256,warm,n/a,640000,4713291,7.36,135.786,6.5,7.8,9.1,0,true,fc6de449bfa75069
+3,mmap,rand,lat,1,256,warm,prewarmed,640000,63482917,99.19,10.081,97.7,115.9,192.7,0,true,fc6de449bfa75069
+3,pread,rand,lat,1,256,warm,prewarmed,640000,274189583,428.42,2.334,421.9,511.7,588.5,0,true,fc6de449bfa75069
+3,mmap,rand,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,1461797625,73089.88,0.014,71080.7,130776.0,145855.5,0,true,c1e417e28ada5b5f
+3,pread,rand,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,1494728041,74736.40,0.013,71902.3,141168.0,196377.6,0,true,c1e417e28ada5b5f
+3,proc,hot,tput,1,256,warm,n/a,4000000,18731459,4.68,213.544,NaN,NaN,NaN,0,true,b5f8cd63079dcfd5
+3,mmap,hot,tput,1,256,warm,prewarmed,4000000,39671833,9.92,100.827,NaN,NaN,NaN,0,true,b5f8cd63079dcfd5
+3,pread,hot,tput,1,256,warm,prewarmed,1000000,375164083,375.16,2.666,NaN,NaN,NaN,0,true,2b6f02fbb2897aaa
+3,mmap,hot,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,558345083,27917.25,0.036,NaN,NaN,NaN,0,true,5e246a04c98b6a0b
+3,pread,hot,tput,1,256,cold,none(run `sudo purge` first on macOS),20000,514151667,25707.58,0.039,NaN,NaN,NaN,0,true,5e246a04c98b6a0b
+3,proc,hot,tput,4,256,warm,n/a,4000000,5740000,5.74,696.864,NaN,NaN,NaN,0,true,4064ede0e0fc7d52
+3,mmap,hot,tput,4,256,warm,prewarmed,4000000,11633625,11.63,343.831,NaN,NaN,NaN,0,true,4064ede0e0fc7d52
+3,pread,hot,tput,4,256,warm,prewarmed,1000000,367337125,1469.35,2.722,NaN,NaN,NaN,0,true,f7593937a80e1f90
+3,mmap,hot,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,166774583,33354.92,0.120,NaN,NaN,NaN,0,true,b5ce6b2d18c53d0b
+3,pread,hot,tput,4,256,cold,none(run `sudo purge` first on macOS),20000,143829542,28765.91,0.139,NaN,NaN,NaN,0,true,b5ce6b2d18c53d0b
+3,proc,hot,lat,1,256,warm,n/a,640000,4806875,7.51,133.143,6.5,7.8,9.1,0,true,caf00ee6a312686d
+3,mmap,hot,lat,1,256,warm,prewarmed,640000,33578917,52.47,19.060,48.2,106.8,162.8,0,true,caf00ee6a312686d
+3,pread,hot,lat,1,256,warm,prewarmed,640000,256494584,400.77,2.495,397.1,494.8,582.0,0,true,caf00ee6a312686d
+3,mmap,hot,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,515673667,25783.68,0.039,21468.8,106390.6,125466.1,0,true,5e246a04c98b6a0b
+3,pread,hot,lat,1,256,cold,none(run `sudo purge` first on macOS),20000,542621667,27131.08,0.037,22082.0,128108.1,149117.2,0,true,5e246a04c98b6a0b
+3,proc,seq,tput,1,4096,warm,n/a,4000000,7728208,1.93,517.584,NaN,NaN,NaN,0,true,67228680c1091096
+3,mmap,seq,tput,1,4096,warm,prewarmed,4000000,56474875,14.12,70.828,NaN,NaN,NaN,0,true,67228680c1091096
+3,pread,seq,tput,1,4096,warm,prewarmed,1000000,323910208,323.91,3.087,NaN,NaN,NaN,0,true,bebb3b249d80e276
+3,mmap,seq,tput,1,4096,cold,none(run `sudo purge` first on macOS),200000,3442500,17.21,58.097,NaN,NaN,NaN,0,true,90e2b12df318937f
+3,pread,seq,tput,1,4096,cold,none(run `sudo purge` first on macOS),200000,66148083,330.74,3.024,NaN,NaN,NaN,0,true,90e2b12df318937f
+3,proc,seq,tput,4,4096,warm,n/a,4000000,2433375,2.43,1643.807,NaN,NaN,NaN,0,true,e9895339cbeaabe4
+3,mmap,seq,tput,4,4096,warm,prewarmed,4000000,38640792,38.64,103.518,NaN,NaN,NaN,0,true,e9895339cbeaabe4
+3,pread,seq,tput,4,4096,warm,prewarmed,1000000,312116584,1248.47,3.204,NaN,NaN,NaN,0,true,ae4d489416b1411e
+3,mmap,seq,tput,4,4096,cold,none(run `sudo purge` first on macOS),200000,2125542,42.51,94.094,NaN,NaN,NaN,0,true,db9ad25aed5e0f1a
+3,pread,seq,tput,4,4096,cold,none(run `sudo purge` first on macOS),200000,80618708,1612.37,2.481,NaN,NaN,NaN,0,true,db9ad25aed5e0f1a
+3,proc,seq,lat,1,4096,warm,n/a,640000,4744250,7.41,134.900,6.5,7.8,9.1,0,true,e09ca43913538d1f
+3,mmap,seq,lat,1,4096,warm,prewarmed,640000,9907375,15.48,64.598,1.3,28.7,5858.1,0,true,e09ca43913538d1f
+3,pread,seq,lat,1,4096,warm,prewarmed,640000,208174042,325.27,3.074,311.2,431.0,687.5,0,true,e09ca43913538d1f
+3,mmap,seq,lat,1,4096,cold,none(run `sudo purge` first on macOS),200000,4509875,22.55,44.347,1.3,22.2,9281.2,0,true,90e2b12df318937f
+3,pread,seq,lat,1,4096,cold,none(run `sudo purge` first on macOS),200000,66562500,332.81,3.005,326.8,381.5,1075.5,0,true,90e2b12df318937f
+3,proc,stride,tput,1,4096,warm,n/a,4000000,8633292,2.16,463.323,NaN,NaN,NaN,0,true,360651dcffba9099
+3,mmap,stride,tput,1,4096,warm,prewarmed,4000000,54111771333,13527.94,0.074,NaN,NaN,NaN,0,true,360651dcffba9099
+3,pread,stride,tput,1,4096,warm,prewarmed,1000000,8230804208,8230.80,0.121,NaN,NaN,NaN,0,true,0b92613f4e28171f
+3,mmap,stride,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,295371000,14768.55,0.068,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+3,pread,stride,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,266961458,13348.07,0.075,NaN,NaN,NaN,0,true,ae7094984ffb9b71
+3,proc,stride,tput,4,4096,warm,n/a,4000000,2408541,2.41,1660.756,NaN,NaN,NaN,0,true,fe599696386d6087
+3,mmap,stride,tput,4,4096,warm,prewarmed,4000000,30033815250,30033.82,0.133,NaN,NaN,NaN,0,true,fe599696386d6087
+3,pread,stride,tput,4,4096,warm,prewarmed,1000000,6142177500,24568.71,0.163,NaN,NaN,NaN,0,true,23038d8d263a2026
+3,mmap,stride,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,228420500,45684.10,0.088,NaN,NaN,NaN,0,true,205eef15ac623ca3
+3,pread,stride,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,203101666,40620.33,0.098,NaN,NaN,NaN,0,true,205eef15ac623ca3
+3,proc,stride,lat,1,4096,warm,n/a,640000,4670458,7.30,137.032,6.5,7.8,9.1,0,true,13881050863d81f0
+3,mmap,stride,lat,1,4096,warm,prewarmed,640000,9433171750,14739.33,0.068,9382.8,67526.0,139505.2,0,true,13881050863d81f0
+3,pread,stride,lat,1,4096,warm,prewarmed,640000,8507062208,13292.28,0.075,8005.2,58149.7,182580.7,0,true,13881050863d81f0
+3,mmap,stride,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,252461083,12623.05,0.079,8186.2,37755.2,60369.8,0,true,ae7094984ffb9b71
+3,pread,stride,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,272071250,13603.56,0.074,9071.6,51518.2,67791.7,0,true,ae7094984ffb9b71
+3,proc,rand,tput,1,4096,warm,n/a,4000000,13467709,3.37,297.007,NaN,NaN,NaN,0,true,f77efa722b1e89cc
+3,mmap,rand,tput,1,4096,warm,prewarmed,4000000,262113222084,65528.31,0.015,NaN,NaN,NaN,0,true,f77efa722b1e89cc
+3,pread,rand,tput,1,4096,warm,prewarmed,1000000,97058781875,97058.78,0.010,NaN,NaN,NaN,0,true,e1d37ee1805e4d35
+3,mmap,rand,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,2454332667,122716.63,0.008,NaN,NaN,NaN,0,true,c478ef2b8b045093
+3,pread,rand,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,2541486125,127074.31,0.008,NaN,NaN,NaN,0,true,c478ef2b8b045093
+3,proc,rand,tput,4,4096,warm,n/a,4000000,4006000,4.01,998.502,NaN,NaN,NaN,0,true,4d54eaf29f2090ba
+3,mmap,rand,tput,4,4096,warm,prewarmed,4000000,91369307875,91369.31,0.044,NaN,NaN,NaN,0,true,4d54eaf29f2090ba
+3,pread,rand,tput,4,4096,warm,prewarmed,1000000,22580667500,90322.67,0.044,NaN,NaN,NaN,0,true,fe5ffb134e7a4d59
+3,mmap,rand,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,791766459,158353.29,0.025,NaN,NaN,NaN,0,true,d6856733cf51cb98
+3,pread,rand,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,1544172042,308834.41,0.013,NaN,NaN,NaN,0,true,d6856733cf51cb98
+3,proc,rand,lat,1,4096,warm,n/a,640000,4669334,7.30,137.065,6.5,7.8,9.1,0,true,01b648d1ba7e482d
+3,mmap,rand,lat,1,4096,warm,prewarmed,640000,52318704041,81747.98,0.012,71309.9,265082.0,944256.5,0,true,01b648d1ba7e482d
+3,pread,rand,lat,1,4096,warm,prewarmed,640000,45449195583,71014.37,0.014,68979.2,118541.7,201046.9,0,true,01b648d1ba7e482d
+3,mmap,rand,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,2546837375,127341.87,0.008,122319.0,215104.2,420975.2,0,true,c478ef2b8b045093
+3,pread,rand,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,2558487000,127924.35,0.008,120546.9,320768.2,349338.5,0,true,c478ef2b8b045093
+3,proc,hot,tput,1,4096,warm,n/a,4000000,18714542,4.68,213.738,NaN,NaN,NaN,0,true,0a44e9aa96ecb15c
+3,mmap,hot,tput,1,4096,warm,prewarmed,4000000,49138333042,12284.58,0.081,NaN,NaN,NaN,0,true,0a44e9aa96ecb15c
+3,pread,hot,tput,1,4096,warm,prewarmed,1000000,56555220083,56555.22,0.018,NaN,NaN,NaN,0,true,1ba22da45cc4851b
+3,mmap,hot,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,1784553791,89227.69,0.011,NaN,NaN,NaN,0,true,d4383d0799edd04f
+3,pread,hot,tput,1,4096,cold,none(run `sudo purge` first on macOS),20000,1777152792,88857.64,0.011,NaN,NaN,NaN,0,true,d4383d0799edd04f
+3,proc,hot,tput,4,4096,warm,n/a,4000000,5262458,5.26,760.101,NaN,NaN,NaN,0,true,3ec2059ce4030a53
+3,mmap,hot,tput,4,4096,warm,prewarmed,4000000,17013121500,17013.12,0.235,NaN,NaN,NaN,0,true,3ec2059ce4030a53
+3,pread,hot,tput,4,4096,warm,prewarmed,1000000,15568099584,62272.40,0.064,NaN,NaN,NaN,0,true,934034bbdbaac927
+3,mmap,hot,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,513138334,102627.67,0.039,NaN,NaN,NaN,0,true,d1d94c9b1ffb60de
+3,pread,hot,tput,4,4096,cold,none(run `sudo purge` first on macOS),20000,485943875,97188.77,0.041,NaN,NaN,NaN,0,true,d1d94c9b1ffb60de
+3,proc,hot,lat,1,4096,warm,n/a,640000,4632125,7.24,138.166,6.5,7.8,9.1,0,true,73c39e987495fb18
+3,mmap,hot,lat,1,4096,warm,prewarmed,640000,11308796125,17669.99,0.057,14395.8,96721.4,181612.0,0,true,73c39e987495fb18
+3,pread,hot,lat,1,4096,warm,prewarmed,640000,45508408167,71106.89,0.014,67627.6,138854.2,365779.9,0,true,73c39e987495fb18
+3,mmap,hot,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,1668327917,83416.40,0.012,79734.4,157565.1,181464.8,0,true,d4383d0799edd04f
+3,pread,hot,lat,1,4096,cold,none(run `sudo purge` first on macOS),20000,1693639917,84682.00,0.012,79804.7,159998.7,176886.7,0,true,d4383d0799edd04f
